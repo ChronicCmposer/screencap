@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>screencap</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.screencap</string>
+	<key>CFBundleName</key>
+	<string>screencap</string>
+	<key>CFBundleDisplayName</key>
+	<string>screencap</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>NSCameraUsageDescription</key>
+	<string>screencap shows the screen of a USB-connected iPhone or iPad.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>screencap plays the audio of a USB-connected iPhone or iPad.</string>
+</dict>
+</plist>
